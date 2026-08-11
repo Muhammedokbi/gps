@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+gps_log.csv
+konum_kayitlari/
+logs/*.csv
+logs/*.log
